@@ -3,9 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Apna College Demo - Learn Coding</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Apna <span>College Demo</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" class="btn-nav">Join Now</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Learn & Become a <span>Top Developer</span></h1>
+            <p>Master Data Structures, Algorithms, and Full-Stack Web Development with practical projects and beginner-friendly tutorials.</p>
+            <a href="#courses" class="btn-primary">Explore Courses</a>
+        </div>
+    </header>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+        <h2>Popular Batches</h2>
+        <div class="course-grid">
+            <div class="card">
+                <h3>Delta - Web Development</h3>
+                <p>Complete Full-Stack Web Development covering HTML, CSS, JavaScript, React, Node.js, and MongoDB.</p>
+                <button class="btn-card" onclick="enrollAlert('Delta - Web Development')">View Details</button>
+            </div>
+            <div class="card">
+                <h3>Alpha - DSA with Java</h3>
+                <p>Build strong problem-solving skills from scratch with Data Structures & Algorithms in Java.</p>
+                <button class="btn-card" onclick="enrollAlert('Alpha - DSA with Java')">View Details</button>
+            </div>
+            <div class="card">
+                <h3>Sigma - DSA + Development</h3>
+                <p>All-in-one placement preparation combining both DSA and Full-Stack Web Development.</p>
+                <button class="btn-card" onclick="enrollAlert('Sigma - DSA + Development')">View Details</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>Why Choose This Demo Platform?</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <h3 class="counter" data-target="500000">0</h3>
+                <p>Happy Learners</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="counter" data-target="150">0</h3>
+                <p>Hands-on Projects</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="counter" data-target="100">0</h3>
+                <p>Placement Prep Modules</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Join Form -->
+    <section class="contact" id="contact">
+        <h2>Start Learning Today</h2>
+        <form id="joinForm">
+            <input type="text" id="name" placeholder="Your Full Name" required>
+            <input type="email" id="email" placeholder="Your Email Address" required>
+            <select id="courseSelect" required>
+                <option value="" disabled selected>Select a Batch</option>
+                <option value="Delta">Delta (Web Dev)</option>
+                <option value="Alpha">Alpha (DSA)</option>
+                <option value="Sigma">Sigma (Combo)</option>
+            </select>
+            <button type="submit" class="btn-primary">Register Now</button>
+        </form>
+        <p id="formMessage" class="form-message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Apna College Demo | Created for GitHub Practice</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
